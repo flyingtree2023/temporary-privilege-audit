@@ -1,0 +1,2 @@
+{"version":1,"type":"approval","id":"approval-01","time":"2026-01-01T09:00:00Z","origin":"synthetic","actor":"employee-01","grant_id":"grant-01","scope":"finance-summary","expires_at":"2026-01-01T09:30:00Z"}
+{"version":1,"type":"approval","id":"approval-02","time":"2026-01-01T09:00:00Z","origin":"synthetic","actor":"employee-02","grant_id":"grant-02","scope":"finance-summary","expires_at":"2026-01-01T09:10:00Z"}
